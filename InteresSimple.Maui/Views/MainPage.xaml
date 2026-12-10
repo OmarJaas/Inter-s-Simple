@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewmodels="clr-namespace:InteresSimple.Maui.ViewModels"
              x:Class="InteresSimple.Maui.Views.MainPage"
              Title="Interes Simple">
+
+    <ContentPage.BindingContext>
+        <viewmodels:MainViewModel/>
+    </ContentPage.BindingContext>
+
     <Grid
     RowDefinitions="Auto,Auto,Auto"
     ColumnDefinitions="*"
@@ -31,7 +37,8 @@
                 <Entry
                 Grid.Row="0"
                 Grid.Column="1"
-                BackgroundColor="WhiteSmoke"/>
+                BackgroundColor="WhiteSmoke"
+                Text="{Binding Path=MontoDeInicio}"/>
 
                 <Label
                 Grid.Row="1"
@@ -43,7 +50,8 @@
                 <Entry
                 Grid.Row="1"
                 Grid.Column="1"
-                BackgroundColor="WhiteSmoke"/>
+                BackgroundColor="WhiteSmoke"
+                Text="{Binding Path=TasaDeInteres}"/>
 
 
                 <Label
@@ -55,7 +63,8 @@
 
                 <Entry
                 Grid.Row="3"
-                Grid.Column="1"/>
+                Grid.Column="1"
+                Text="{Binding Path=DuracionAños}"/>
 
 
             </Grid>
@@ -69,10 +78,14 @@
         Spacing="24">
 
             <Button
-            Text="Calcular"/>
+            Text="Calcular"
+            BackgroundColor="Green"
+            Command="{Binding Path=CalcularCommand}"/>
 
             <Button
-            Text="Limpiar"/>
+            Text="Limpiar"
+            BackgroundColor="Blue"
+            Command="{Binding Path=LimpiarCommand}"/>
 
         </HorizontalStackLayout>
 
@@ -96,7 +109,8 @@
                 Grid.Column="0"
                 FontAttributes="Bold"
                 FontSize="20"
-                HorizontalTextAlignment="Center"/>
+                HorizontalTextAlignment="Center"
+                Text="{Binding Path=InteresGenerado}"/>
 
                 <Label
                 Grid.Row="2"
@@ -105,11 +119,12 @@
                 Text="Importe del prestamo al final del periodo:"/>
 
                 <Label
-                    Grid.Row="3"
-                    Grid.Column="0"
-                    FontAttributes="Bold"
-                    FontSize="20"
-                    HorizontalTextAlignment="Center"/>
+                Grid.Row="3"
+                Grid.Column="0"
+                FontAttributes="Bold"
+                FontSize="20"
+                HorizontalTextAlignment="Center"
+                Text="{Binding Path=ImporteTotalPagado}"/>
 
             </Grid>
 
