@@ -15,8 +15,8 @@
         Grid.Column="0">
 
             <Grid
-            RowDefinitions="*,*,*,*"
-            ColumnDefinitions="Auto,*,Auto"
+            RowDefinitions="Auto,Auto,Auto"
+            ColumnDefinitions="Auto,*"
             Padding="16"
             RowSpacing="8"
             ColumnSpacing="8">
@@ -31,7 +31,6 @@
                 <Entry
                 Grid.Row="0"
                 Grid.Column="1"
-                Grid.ColumnSpan="2"
                 BackgroundColor="WhiteSmoke"/>
 
                 <Label
@@ -82,11 +81,10 @@
         Grid.Column="0">
 
             <Grid
-            RowDefinitions="*,*,*,*,*,*"
-            ColumnDefinitions="*,Auto"
+            RowDefinitions="Auto,Auto,Auto,Auto"
+            ColumnDefinitions="*"
             Padding="16"
-            RowSpacing="8"
-            ColumnSpacing="4">
+            RowSpacing="8">
 
                 <Label
                 Grid.Row="0"
@@ -96,7 +94,22 @@
                 <Label
                 Grid.Row="1"
                 Grid.Column="0"
+                FontAttributes="Bold"
+                FontSize="20"
+                HorizontalTextAlignment="Center"/>
+
+                <Label
+                Grid.Row="2"
+                Grid.Column="0"
+                Margin="0,8,0,0"
                 Text="Importe del prestamo al final del periodo:"/>
+
+                <Label
+                    Grid.Row="3"
+                    Grid.Column="0"
+                    FontAttributes="Bold"
+                    FontSize="20"
+                    HorizontalTextAlignment="Center"/>
 
             </Grid>
 
